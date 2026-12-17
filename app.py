@@ -9,8 +9,8 @@ from nltk.stem import WordNetLemmatizer
 from nltk.tokenize import word_tokenize, sent_tokenize
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-st.set_page_config(page_title="Pure NLP Summarizer", layout="centered")
-st.title("News & Research Paper Summarizer (Pure NLP)")
+st.set_page_config(page_title="Summarizer", layout="centered")
+st.title("News & Article Summarizer (Pure NLP)")
 st.markdown("Built with **NLTK + TF-IDF** — fast, lightweight extractive summarization and keyword extraction.")
 
 @st.cache_resource
